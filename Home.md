@@ -58,7 +58,7 @@ Wysłanie mastera na githuba
 Deploy ma produkcje (zakłada, że repo apki produkcyjnej na heroku masz dodane jako production)
 * git push production master
 
-
+# Inne przydatne komendy
 * Git add . dodaje do repo wszystkie pliki
 * Git pull --rebase origin master - zmiany które są na masterze są wrzucane do twojego repo
 
