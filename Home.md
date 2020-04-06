@@ -63,3 +63,6 @@ Deploy ma produkcje (zakłada, że repo apki produkcyjnej na heroku masz dodane 
 * Git pull --rebase origin master - zmiany które są na masterze są wrzucane do twojego repo
 
 ## 
+Video about git rebase (record of call on zoom in polish language):
+https://www.youtube.com/watch?v=Vydv7Bzy4BQ&fbclid=IwAR2b8NnoUxR3RnQsEHw9B2_iF5x4rXY0oCSASITPLYZdrHvsU_CmsXjkdlA
+
